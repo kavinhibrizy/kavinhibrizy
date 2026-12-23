@@ -4,9 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=55E6C1&center=true&vCenter=true&width=700&lines=Aspiring+Machine+Learning+Engineer;Data+Science+%7C+Analytics+%7C+AI;Building+Data-Driven+Solutions" alt="Typing SVG" />
 
-
-<br/><br/>
-
 <br/>
 
 <a href="https://www.linkedin.com/in/kavinhibrizy/" title="LinkedIn">
