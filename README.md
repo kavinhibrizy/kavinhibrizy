@@ -72,12 +72,8 @@ My experience includes working with Python, SQL, data visualization, and machine
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=kavinhibrizy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinhibrizy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-</div>
+<br/>
 
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
 <img src="https://raw.githubusercontent.com/kavinhibrizy/kavinhibrizy/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
+
 </div>
