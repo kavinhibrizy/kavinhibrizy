@@ -12,6 +12,16 @@
 
 **Turning data into insights and ideas into solutions.**
 
+<br/>
+
+<a href="https://www.linkedin.com/in/kavinhibrizy/">
+  <img src="https://img.shields.io/badge/-%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/kav.innnnnn/">
+  <img src="https://img.shields.io/badge/-%20-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+
 </div>
 
 ---
@@ -78,22 +88,4 @@ My experience includes working with Python, SQL, data visualization, and machine
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kavinhibrizy/kavinhibrizy/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
-</div>
-
----
-
-## 🤝 Connect
-
-<div align="center">
-
-<a href="https://github.com/kavinhibrizy">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<br/><br/>
-
-*Thanks for stopping by!*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:55E6C1&height=100&section=footer" alt="Footer" />
-
 </div>
