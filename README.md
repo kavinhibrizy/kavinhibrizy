@@ -18,7 +18,9 @@
 
 ## 👨‍💻 About Me
 
-I'm Kavin Hibrizy Pradipto Eska, interested in **Machine Learning, Data Science, and Data Engineering**. I enjoy working with data, building practical solutions, and continuously improving my programming skills.
+I'm Kavin Hibrizy Pradipto Eska, a technology enthusiast interested in **Machine Learning, Data Science, and Data Engineering**. I enjoy using programming and analytical thinking to explore data, understand patterns, and turn findings into practical solutions.
+
+My experience includes working with Python, SQL, data visualization, and machine learning projects. I'm especially interested in how data can support better decisions and how technology can solve real-world problems. I learn best by experimenting, building projects, and continuously strengthening my fundamentals.
 
 ---
 
@@ -27,29 +29,32 @@ I'm Kavin Hibrizy Pradipto Eska, interested in **Machine Learning, Data Science,
 <div align="center">
 
 ### Programming Languages
-<img src="https://skillicons.dev/icons?i=python,go,r" alt="Python, Go, R" />
+<img src="https://skillicons.dev/icons?i=python,go,r,html,css,js" alt="Python, Go, R, HTML, CSS, JavaScript" />
 
 ### Data Science & Machine Learning
-<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="48" alt="Scikit-learn" />
+<p>
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="46" alt="Pandas" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="46" alt="NumPy" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="46" alt="Scikit-learn" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/plotly/3F4F75" height="46" alt="Plotly" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="46" alt="Streamlit" />
+</p>
 
 ### Databases
 <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL and MySQL" />
 
 ### Data Analytics & Visualization
-
-<table align="center">
-  <tr>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI" />
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/lookerstudio/4285F4" width="48" height="48" alt="Google Data Studio" />
-    </td>
-    <td align="center" width="100">
-      <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="48" height="48" alt="Microsoft Excel" />
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://img.icons8.com/color/96/power-bi.png" width="52" height="52" alt="Power BI" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/96/google-data-studio.png" width="52" height="52" alt="Google Data Studio" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="52" height="52" alt="Microsoft Excel" />
+</p>
 
 ### Development Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" alt="Git, GitHub, VS Code, Anaconda" />
@@ -83,9 +88,6 @@ I'm Kavin Hibrizy Pradipto Eska, interested in **Machine Learning, Data Science,
 
 <a href="https://github.com/kavinhibrizy">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <br/><br/>
