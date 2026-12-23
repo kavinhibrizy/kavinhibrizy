@@ -4,22 +4,17 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=55E6C1&center=true&vCenter=true&width=700&lines=Aspiring+Machine+Learning+Engineer;Data+Science+%7C+Analytics+%7C+AI;Building+Data-Driven+Solutions" alt="Typing SVG" />
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=kavinhibrizy&style=flat-square&color=55E6C1&label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/><br/>
 
-**Turning data into insights and ideas into solutions.**
-
 <br/>
 
-<a href="https://www.linkedin.com/in/kavinhibrizy/">
-  <img src="https://img.shields.io/badge/-%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<a href="https://www.linkedin.com/in/kavinhibrizy/" title="LinkedIn">
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" height="38" alt="LinkedIn" />
 </a>
-&nbsp;
-<a href="https://www.instagram.com/kav.innnnnn/">
-  <img src="https://img.shields.io/badge/-%20-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/kav.innnnnn/" title="Instagram">
+  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" height="38" alt="Instagram" />
 </a>
 
 </div>
