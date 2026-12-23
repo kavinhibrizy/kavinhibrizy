@@ -10,7 +10,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/kavinhibrizy/" title="LinkedIn">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" height="38" alt="LinkedIn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="38" height="38" alt="LinkedIn" />
 </a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/kav.innnnnn/" title="Instagram">
