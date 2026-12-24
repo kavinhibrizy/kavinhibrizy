@@ -70,7 +70,7 @@ A selection of projects that represent my interests in predictive modeling, anal
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kavinhibrizy&hide_border=true&background=0B1220&ring=55E6C1&fire=55E6C1&currStreakLabel=55E6C1&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="80%" alt="GitHub contribution streak" />
+<img src=".github/profile-assets/streak.svg" width="100%" alt="Live GitHub contribution activity over the last 12 months, including current and longest streaks" />
 
 </div>
 
