@@ -89,7 +89,8 @@ do {
 } while (cursor);
 
 const totalContributions = calendar.totalContributions;
-const days = calendar.weeks.flatMap((week) => week.contributionDays);
+const todayUtc = now.toISOString().slice(0, 10);
+const days = calendar.weeks.flatMap((week) => week.contributionDays).filter((day) => day.date <= todayUtc);
 let longest = 0;
 let run = 0;
 for (const day of days) {
