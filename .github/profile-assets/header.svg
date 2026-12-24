@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Kavin Hibrizy Pradipto Eska</title>
+<desc id="desc">Informatics student focused on machine learning, data science, data analytics and data engineering.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D19"/><stop offset="1" stop-color="#142235"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55E6C1"/><stop offset="1" stop-color="#A1FFE8"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#55E6C1" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<circle cx="1030" cy="80" r="105" fill="#55E6C1" opacity=".10" filter="url(#glow)"/>
+<circle cx="1030" cy="80" r="74" fill="none" stroke="#55E6C1" stroke-opacity=".42"/>
+<circle cx="1030" cy="80" r="55" fill="none" stroke="#55E6C1" stroke-opacity=".22"/>
+<path d="M920 170H1110M970 190H1160M1000 210H1140" stroke="#55E6C1" stroke-opacity=".22" stroke-width="2"/>
+<g fill="#55E6C1"><circle cx="965" cy="75" r="5"/><circle cx="1093" cy="112" r="4"/><circle cx="1028" cy="155" r="3"/><circle cx="1120" cy="55" r="3"/></g>
+<rect x="62" y="58" width="5" height="174" rx="2.5" fill="url(#mint)"/>
+<text x="94" y="88" fill="#55E6C1" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="4">INFORMATICS · TELKOM UNIVERSITY</text>
+<text x="90" y="151" fill="#F3F7FA" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="800" letter-spacing="1">KAVIN HIBRIZY</text>
+<text x="93" y="185" fill="#C5D1DD" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="2">PRADIPTO ESKA</text>
+<rect x="94" y="211" width="38" height="3" rx="1.5" fill="#55E6C1"/>
+<text x="145" y="219" fill="#D5E2E8" font-family="Arial,Helvetica,sans-serif" font-size="17">Machine Learning  /  Data Science  /  Analytics  /  Engineering</text>
+<text x="1135" y="270" text-anchor="end" fill="#55E6C1" font-family="monospace" font-size="13" letter-spacing="2">BUILD · LEARN · ITERATE</text>
+</svg>
