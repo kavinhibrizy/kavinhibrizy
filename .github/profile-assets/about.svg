@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+<title id="title">About Kavin</title><desc id="desc">Informatics undergraduate with interests in applied machine learning, analytics and data engineering.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#111E2E"/></linearGradient></defs>
+<rect width="1200" height="210" rx="18" fill="url(#bg)" stroke="#55E6C1" stroke-opacity=".32"/>
+<text x="38" y="48" fill="#55E6C1" font-family="monospace" font-size="16" font-weight="700" letter-spacing="2">01 / PROFILE</text>
+<text x="38" y="91" fill="#F3F7FA" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700">Turning data into useful decisions.</text>
+<text x="38" y="129" fill="#C5D1DD" font-family="Arial,Helvetica,sans-serif" font-size="18">I build data projects across predictive modeling, customer analytics, business intelligence,</text>
+<text x="38" y="158" fill="#C5D1DD" font-family="Arial,Helvetica,sans-serif" font-size="18">and process analysis—from data preparation and model development to visual storytelling.</text>
+<text x="38" y="188" fill="#55E6C1" font-family="monospace" font-size="13">PYTHON  ·  SQL  ·  MACHINE LEARNING  ·  DATA WORKFLOWS</text>
+</svg>
