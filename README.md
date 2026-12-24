@@ -1,95 +1,80 @@
-<!--
-  KAVIN HIBRIZY — GitHub Profile
-  Visual identity: Deep Navy #0B1220 · Mint #55E6C1
-  Project cards and profile banners are maintained in .github/profile-assets/
--->
+# Hi, I'm Kavin! 👋
 
 <div align="center">
 
-<img src=".github/profile-assets/header.svg" width="100%" alt="Kavin Hibrizy Pradipto Eska — Machine Learning, Data Science, Analytics and Data Engineering" />
-
-</div>
-
-## 01 / About
-
-<div align="center">
-  <img src=".github/profile-assets/about.svg" width="100%" alt="About Kavin — building data projects across predictive modeling, customer analytics, business intelligence and process analysis." />
-</div>
-
-I'm an **Informatics undergraduate at Telkom University** interested in turning raw data into reliable models, useful insights, and practical tools.
-
-My work spans **machine learning, customer and people analytics, data engineering, and business intelligence**. I enjoy the full problem-solving process: understanding the business context, preparing data, building analytical workflows, evaluating models, and presenting findings clearly.
-
-Outside individual projects, I've also worked with **talent analytics and performance management** at AIESEC in Bandung, and supported **power-system operational planning and evaluation** during my PLN internship.
-
-## 02 / Toolkit
-
-<div align="center">
-  <img src=".github/profile-assets/stack.svg" width="100%" alt="Kavin's toolkit: Python, SQL, Go, R, Scikit-learn, PyTorch, Pandas, NumPy, PySpark, PostgreSQL, MySQL, Power BI, Plotly, Streamlit, Excel, Git, GitHub, VS Code, Jupyter and Anaconda." />
-</div>
-
-## 03 / Selected Work
-
-A selection of projects that represent my interests in predictive modeling, analytics, data platforms, and process improvement.
-
-<div align="center">
-
-<a href="https://github.com/kavinhibrizy/employee-attrition-prediction">
-  <img src=".github/profile-assets/project-employee-attrition.svg" width="49%" alt="Employee Attrition Prediction — workforce analytics across 700K rows, residual GBDTs, Wide and Deep, nested stacking; 0.836765 OOF AUC." />
-</a>
-<a href="https://github.com/kavinhibrizy/olist-customer-analytics">
-  <img src=".github/profile-assets/project-olist.svg" width="49%" alt="Olist Customer Analytics — RFM segmentation, market-basket analysis, delivery-time regression and repeat-purchase modeling." />
-</a>
-<a href="https://github.com/kavinhibrizy/beverage-fmcg-business-intelligence">
-  <img src=".github/profile-assets/project-fmcg.svg" width="49%" alt="FMCG Business Intelligence — PostgreSQL data warehouse and Power BI business reporting." />
-</a>
-<a href="https://github.com/kavinhibrizy/taxi-price-prediction">
-  <img src=".github/profile-assets/project-taxi.svg" width="49%" alt="NYC Taxi Fare Prediction — fare prediction using PySpark and geospatial feature engineering." />
-</a>
-<a href="https://github.com/kavinhibrizy/pizzeria-process-mining">
-  <img src=".github/profile-assets/project-process-mining.svg" width="49%" alt="Pizzeria Process Mining — PM4Py process discovery, variant analysis, bottleneck analysis and conformance checking." />
-</a>
-<a href="https://github.com/kavinhibrizy/financial-stress-prediction">
-  <img src=".github/profile-assets/project-financial-stress.svg" width="49%" alt="Financial Stress Prediction — Zindi challenge pipeline with semi-supervised distillation and 0.73814 15-fold CV score." />
-</a>
-
-</div>
-
-<p align="center">
-  <a href="https://github.com/kavinhibrizy?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-55E6C1?style=for-the-badge&logo=github&logoColor=0B1220&labelColor=0B1220" alt="Explore all repositories" />
-  </a>
-</p>
-
-## 04 / GitHub Analytics
-
-<div align="center">
-
-<img src=".github/profile-assets/stats.svg" width="49%" alt="Live GitHub statistics: contributions, commits, pull requests, issues, stars and public repositories" />
-<img src=".github/profile-assets/languages.svg" width="49%" alt="Programming language breakdown across public owned repositories" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=55E6C1&center=true&vCenter=true&width=700&lines=Aspiring+Machine+Learning+Engineer;Data+Science+%7C+Analytics+%7C+AI;Building+Data-Driven+Solutions" alt="Typing SVG" />
 
 <br/>
 
-<img src=".github/profile-assets/streak.svg" width="100%" alt="Live GitHub contribution activity over the last 12 months, including current and longest streaks" />
-
-</div>
-
-## 06 / Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/kavinhibrizy/kavinhibrizy/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+<a href="https://www.linkedin.com/in/kavinhibrizy/" title="LinkedIn">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="38" height="38" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/kav.innnnnn/" title="Instagram">
+  <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" height="38" alt="Instagram" />
+</a>
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
+
+I'm Kavin Hibrizy Pradipto Eska, a technology enthusiast interested in **Machine Learning, Data Science, and Data Engineering**. I enjoy using programming and analytical thinking to explore data, understand patterns, and turn findings into practical solutions.
+
+My experience includes working with Python, SQL, data visualization, and machine learning projects. I'm especially interested in how data can support better decisions and how technology can solve real-world problems. I learn best by experimenting, building projects, and continuously strengthening my fundamentals.
+
+---
+
+## ⚡ Tech Stack
+
 <div align="center">
 
-<img src="https://img.shields.io/badge/BUILD-LEARN-ITERATE-55E6C1?style=flat-square&labelColor=0B1220" alt="Build, learn, iterate" />
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,go,r,html,css,js" alt="Python, Go, R, HTML, CSS, JavaScript" />
+
+### Data Science & Machine Learning
+
+<img src="https://cdn.simpleicons.org/pandas/150458" height="42" alt="Pandas" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/numpy/013243" height="42" alt="NumPy" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="42" alt="Scikit-learn" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/plotly/3F4F75" height="42" alt="Plotly" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="42" alt="Streamlit" />
+
+### Data Analytics & Visualization
+
+<img src="https://img.icons8.com/color/96/power-bi.png" width="46" height="46" alt="Power BI" />
+&nbsp;&nbsp;
+<img src="https://img.icons8.com/color/96/google-data-studio.png" width="46" height="46" alt="Google Data Studio" />
+&nbsp;&nbsp;
+<img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="46" height="46" alt="Microsoft Excel" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL and MySQL" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" alt="Git, GitHub, VS Code, Anaconda" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavinhibrizy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinhibrizy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/>
 
-<sub>Focused on building practical, data-driven solutions.</sub>
+<img src="https://raw.githubusercontent.com/kavinhibrizy/kavinhibrizy/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
 
 </div>
