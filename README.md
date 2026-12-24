@@ -75,19 +75,11 @@ My experience includes working with Python, SQL, data visualization, and machine
 
 <div align="center">
 
-<table width="100%" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=kavinhibrizy&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub statistics" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinhibrizy&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top languages" />
-    </td>
-  </tr>
-</table>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavinhibrizy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinhibrizy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/kavinhibrizy/kavinhibrizy/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+<img src="https://raw.githubusercontent.com/kavinhibrizy/kavinhibrizy/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
 
 </div>
