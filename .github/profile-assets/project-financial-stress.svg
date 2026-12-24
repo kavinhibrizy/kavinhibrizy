@@ -11,6 +11,6 @@
 <text x="32" y="115" fill="#B9C9D7" font-family="Arial,Helvetica,sans-serif" font-size="15">Zindi liquidity stress prediction challenge pipeline.</text>
 <text x="32" y="140" fill="#B9C9D7" font-family="Arial,Helvetica,sans-serif" font-size="15">Semi-supervised distillation with PyTorch and GBDTs.</text>
 <path d="M32 165H568" stroke="#55E6C1" stroke-opacity=".25"/>
-<text x="32" y="190" fill="#55E6C1" font-family="monospace" font-size="12" letter-spacing="1.2">0.73814 15-FOLD CV AUC</text>
+<text x="32" y="190" fill="#55E6C1" font-family="monospace" font-size="12" letter-spacing="1.2">15-FOLD CV SCORE 0.73814 · LOG LOSS 0.22852</text>
 <text x="565" y="190" fill="#60788C" font-family="monospace" font-size="12" text-anchor="end">VIEW REPOSITORY ↗</text>
 </svg>
