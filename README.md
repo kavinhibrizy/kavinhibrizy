@@ -65,8 +65,8 @@ A selection of projects that represent my interests in predictive modeling, anal
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kavinhibrizy&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1220&title_color=55E6C1&text_color=C9D1D9&icon_color=55E6C1&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinhibrizy&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=55E6C1&text_color=C9D1D9" alt="Most used programming languages" />
+<img src=".github/profile-assets/stats.svg" width="49%" alt="Live GitHub statistics: contributions, commits, pull requests, issues, stars and public repositories" />
+<img src=".github/profile-assets/languages.svg" width="49%" alt="Programming language breakdown across public owned repositories" />
 
 <br/>
 
@@ -74,7 +74,7 @@ A selection of projects that represent my interests in predictive modeling, anal
 
 </div>
 
-## 05 / Contribution Activity
+## 06 / Contribution Activity
 
 <div align="center">
 
