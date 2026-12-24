@@ -21,7 +21,7 @@ jobs:
           github_user_name: kavinhibrizy
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23A1FFE8&color_dots=%230B1020,%23152A2B,%231D6658,%232FAE8C,%2355E6C1
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Publish snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
