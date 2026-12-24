@@ -28,46 +28,41 @@ My experience includes working with Python, SQL, data visualization, and machine
 
 ## ⚡ Tech Stack
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h3>Programming Languages</h3>
-      <img src="https://skillicons.dev/icons?i=python,go,r,html,css,js" alt="Python, Go, R, HTML, CSS, JavaScript" />
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h3>Development Tools</h3>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" alt="Git, GitHub, VS Code, Anaconda" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h3>Data Science &amp; Machine Learning</h3>
-      <img src="https://cdn.simpleicons.org/pandas/150458" height="42" alt="Pandas" />
-      &nbsp;
-      <img src="https://cdn.simpleicons.org/numpy/013243" height="42" alt="NumPy" />
-      &nbsp;
-      <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="42" alt="Scikit-learn" />
-      <br/><br/>
-      <img src="https://cdn.simpleicons.org/plotly/3F4F75" height="42" alt="Plotly" />
-      &nbsp;
-      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="42" alt="Streamlit" />
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h3>Data Analytics &amp; Visualization</h3>
-      <img src="https://img.icons8.com/color/96/power-bi.png" width="46" height="46" alt="Power BI" />
-      &nbsp;
-      <img src="https://img.icons8.com/color/96/google-data-studio.png" width="46" height="46" alt="Google Data Studio" />
-      &nbsp;
-      <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="46" height="46" alt="Microsoft Excel" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <h3>Databases</h3>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL and MySQL" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,go,r,html,css,js" alt="Python, Go, R, HTML, CSS, JavaScript" />
+
+### Data Science & Machine Learning
+
+<img src="https://cdn.simpleicons.org/pandas/150458" height="42" alt="Pandas" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/numpy/013243" height="42" alt="NumPy" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="42" alt="Scikit-learn" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/plotly/3F4F75" height="42" alt="Plotly" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="42" alt="Streamlit" />
+
+### Data Analytics & Visualization
+
+<img src="https://img.icons8.com/color/96/power-bi.png" width="46" height="46" alt="Power BI" />
+&nbsp;&nbsp;
+<img src="https://img.icons8.com/color/96/google-data-studio.png" width="46" height="46" alt="Google Data Studio" />
+&nbsp;&nbsp;
+<img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" width="46" height="46" alt="Microsoft Excel" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL and MySQL" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" alt="Git, GitHub, VS Code, Anaconda" />
+
+</div>
 
 ---
 
