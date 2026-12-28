@@ -71,7 +71,7 @@ My experience includes working with Python, SQL, data visualization, and machine
 <div align="center">
 
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kavinhibrizy&theme=tokyonight" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinhibrizy&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kavinhibrizy&theme=tokyonight" alt="Top languages by repository" />
 
 <br/>
 
