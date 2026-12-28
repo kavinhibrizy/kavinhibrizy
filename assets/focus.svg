@@ -3,35 +3,35 @@
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.25; }
+      50% { opacity: 0.2; }
     }
     @keyframes fadeBlink {
-      0%, 100% { opacity: 0.95; }
-      50% { opacity: 0.25; }
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
     }
     @keyframes softBreath {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
+      50% { opacity: 0.4; }
     }
-    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
-    .cursor-blink { animation: fadeBlink 1.1s steps(2, start) infinite; }
+    .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    .cursor-blink { animation: fadeBlink 0.9s steps(1, end) infinite; }
 
     @keyframes barPulse {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
+      50% { opacity: 0.4; }
     }
-    @keyframes statusFadeA {
-      0%, 44% { opacity: 1; }
-      50%, 94% { opacity: 0; }
+    @keyframes statusSnapA {
+      0%, 46% { opacity: 1; }
+      47%, 98% { opacity: 0; }
       100% { opacity: 1; }
     }
-    @keyframes statusFadeB {
-      0%, 44% { opacity: 0; }
-      50%, 94% { opacity: 1; }
+    @keyframes statusSnapB {
+      0%, 46% { opacity: 0; }
+      47%, 98% { opacity: 1; }
       100% { opacity: 0; }
     }
-    .st-a { animation: statusFadeA 8s ease-in-out infinite; }
-    .st-b { animation: statusFadeB 8s ease-in-out infinite; }
+    .st-a { animation: statusSnapA 7.5s steps(1, end) infinite; }
+    .st-b { animation: statusSnapB 7.5s steps(1, end) infinite; }
     
   </style>
   <defs>
@@ -51,18 +51,15 @@
   <text x="42" y="31" class="mono" font-size="14" font-weight="700" fill="#f5e6e8">telemetry</text>
   <text x="132" y="31" class="mono" font-size="12.5" fill="#8c6d70">cat ~/.focus</text>
 
-  <!-- Animated rotating status lines -->
   <text x="24" y="64" class="mono st-a" font-size="13" font-weight="600" fill="#f5e6e8">&gt; exploring: predictive maintenance, geospatial ML &amp; interactive data apps<tspan fill="#ff2a3c" class="cursor-blink"> _</tspan></text>
   <text x="24" y="64" class="mono st-b" font-size="13" font-weight="600" fill="#f5e6e8">&gt; currently building: factory-doctor, breathing-isles &amp; analytics dashboards<tspan fill="#ff2a3c" class="cursor-blink"> _</tspan></text>
 
-  <!-- Language distribution bar -->
   <rect x="24" y="84" width="852" height="10" rx="5" fill="#1a090b" />
   <rect x="24" y="84" width="460" height="10" rx="5" fill="#ff2a3c" style="animation: barPulse 3.2s ease-in-out 0s infinite;" />
   <rect x="488" y="84" width="210" height="10" rx="3" fill="#c91c2b" style="animation: barPulse 3.2s ease-in-out 0.4s infinite;" />
   <rect x="702" y="84" width="105" height="10" rx="3" fill="#82151f" style="animation: barPulse 3.2s ease-in-out 0.8s infinite;" />
   <rect x="811" y="84" width="65" height="10" rx="4" fill="#470e14" style="animation: barPulse 3.2s ease-in-out 1.2s infinite;" />
 
-  <!-- Legend -->
   <circle cx="30" cy="116" r="4" fill="#ff2a3c" />
   <text x="40" y="120" class="mono" font-size="11.5" fill="#8c6d70">Python / Jupyter 54%</text>
   <circle cx="220" cy="116" r="4" fill="#c91c2b" />

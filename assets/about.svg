@@ -3,22 +3,23 @@
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.25; }
+      50% { opacity: 0.2; }
     }
     @keyframes fadeBlink {
-      0%, 100% { opacity: 0.95; }
-      50% { opacity: 0.25; }
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
     }
     @keyframes softBreath {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
+      50% { opacity: 0.4; }
     }
-    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
-    .cursor-blink { animation: fadeBlink 1.1s steps(2, start) infinite; }
+    .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    .cursor-blink { animation: fadeBlink 0.9s steps(1, end) infinite; }
 
-    @keyframes rowWave {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
+    @keyframes rowSnap {
+      0%, 82% { opacity: 1; }
+      85%, 92% { opacity: 0.12; }
+      95%, 100% { opacity: 1; }
     }
     
   </style>
@@ -27,40 +28,39 @@
   <text x="42" y="31" class="mono" font-size="14" font-weight="700" fill="#f5e6e8">about</text>
   <text x="102" y="31" class="mono" font-size="12.5" fill="#8c6d70">git log --graph</text>
   <line x1="24" y1="46" x2="876" y2="46" stroke="#1e0b0d" stroke-width="1" />
-  <!-- Vertical git graph line -->
   <line x1="36" y1="74" x2="36" y2="234" stroke="#c91c2b" stroke-width="2" />
-  <g style="animation: rowWave 4.8s ease-in-out 0.00s infinite;">
+  <g style="animation: rowSnap 6s steps(1, end) 0.00s infinite;">
     <circle cx="36" cy="74" r="4.5" fill="#ff2a3c" />
     <text x="54" y="78" class="mono" font-size="12" fill="#8c6d70">e7dbd05</text>
     <text x="114" y="78" class="mono" font-size="12" font-weight="700" fill="#ff2a3c">(HEAD -> main)</text>
     <text x="222" y="78" class="mono" font-size="12.5" font-weight="600" fill="#f5e6e8">working on factory-doctor: An interactive predictive maintenance...</text>
     <text x="874" y="78" class="mono" font-size="11.5" fill="#8c6d70" text-anchor="end">this week</text>
   </g>
-  <g style="animation: rowWave 4.8s ease-in-out 0.45s infinite;">
+  <g style="animation: rowSnap 6s steps(1, end) 0.55s infinite;">
     <circle cx="36" cy="106" r="4.5" fill="#e02435" />
     <text x="54" y="110" class="mono" font-size="12" fill="#8c6d70">831370c</text>
     <text x="114" y="110" class="mono" font-size="12.5" font-weight="600" fill="#f5e6e8">worked on breathing-isles: Turn £160bn of UK climate modelling into...</text>
     <text x="874" y="110" class="mono" font-size="11.5" fill="#8c6d70" text-anchor="end">this week</text>
   </g>
-  <g style="animation: rowWave 4.8s ease-in-out 0.90s infinite;">
+  <g style="animation: rowSnap 6s steps(1, end) 1.10s infinite;">
     <circle cx="36" cy="138" r="4.5" fill="#e02435" />
     <text x="54" y="142" class="mono" font-size="12" fill="#8c6d70">88629bb</text>
     <text x="114" y="142" class="mono" font-size="12.5" font-weight="600" fill="#f5e6e8">worked on power-system-web-and-dashboard: Power system analytics...</text>
     <text x="874" y="142" class="mono" font-size="11.5" fill="#8c6d70" text-anchor="end">this week</text>
   </g>
-  <g style="animation: rowWave 4.8s ease-in-out 1.35s infinite;">
+  <g style="animation: rowSnap 6s steps(1, end) 1.65s infinite;">
     <circle cx="36" cy="170" r="4.5" fill="#e02435" />
     <text x="54" y="174" class="mono" font-size="12" fill="#8c6d70">0cb909e</text>
     <text x="114" y="174" class="mono" font-size="12.5" font-weight="600" fill="#f5e6e8">made 141 contributions in the last year</text>
     <text x="874" y="174" class="mono" font-size="11.5" fill="#8c6d70" text-anchor="end">2026</text>
   </g>
-  <g style="animation: rowWave 4.8s ease-in-out 1.80s infinite;">
+  <g style="animation: rowSnap 6s steps(1, end) 2.20s infinite;">
     <circle cx="36" cy="202" r="4.5" fill="#e02435" />
     <text x="54" y="206" class="mono" font-size="12" fill="#8c6d70">f08c919</text>
     <text x="114" y="206" class="mono" font-size="12.5" font-weight="600" fill="#f5e6e8">kept a 12 day streak going</text>
     <text x="874" y="206" class="mono" font-size="11.5" fill="#8c6d70" text-anchor="end">today</text>
   </g>
-  <g style="animation: rowWave 4.8s ease-in-out 2.25s infinite;">
+  <g style="animation: rowSnap 6s steps(1, end) 2.75s infinite;">
     <circle cx="36" cy="234" r="4.5" fill="#e02435" />
     <text x="54" y="238" class="mono" font-size="12" fill="#8c6d70">0cb5127</text>
     <text x="114" y="238" class="mono" font-size="12.5" font-weight="600" fill="#f5e6e8">init: ML &amp; Data Science developer, Indonesia</text>
