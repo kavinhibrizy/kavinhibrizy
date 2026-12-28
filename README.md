@@ -35,12 +35,18 @@
   <img src="./assets/project-4.svg" width="49%" alt="spotify-churn-prediction" />
 </a>
 
-<br/><br/>
+<br/>
 
-<sub>
-  <a href="https://www.linkedin.com/in/kavinhibrizy/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/kav.innnnnn/">Instagram</a>
-</sub>
+<img src="./assets/socials-header.svg" width="100%" alt="Socials" />
+
+<a href="https://www.linkedin.com/in/kavinhibrizy/">
+  <img src="./assets/social-1.svg" width="32%" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/kav.innnnnn/">
+  <img src="./assets/social-2.svg" width="32%" alt="Instagram" />
+</a>
+<a href="https://github.com/kavinhibrizy">
+  <img src="./assets/social-3.svg" width="32%" alt="GitHub" />
+</a>
 
 </div>

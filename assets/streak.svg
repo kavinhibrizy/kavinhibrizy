@@ -3,18 +3,18 @@
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.25; }
+      50% { opacity: 0.2; }
     }
     @keyframes fadeBlink {
-      0%, 100% { opacity: 0.95; }
-      50% { opacity: 0.25; }
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
     }
     @keyframes softBreath {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
+      50% { opacity: 0.4; }
     }
-    .pulse-dot { animation: pulseDot 2.4s ease-in-out infinite; }
-    .cursor-blink { animation: fadeBlink 1.1s steps(2, start) infinite; }
+    .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    .cursor-blink { animation: fadeBlink 0.9s steps(1, end) infinite; }
 
     @keyframes cellPulse {
       0%, 100% { opacity: 1; }
