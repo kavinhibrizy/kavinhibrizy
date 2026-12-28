@@ -11,26 +11,26 @@
     }
     @keyframes softBreath {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
+      50% { opacity: 0.42; }
     }
     .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
     .cursor-blink { animation: fadeBlink 0.9s steps(1, end) infinite; }
 
     @keyframes socialSnap {
       0%, 76% { opacity: 1; }
-      80%, 88% { opacity: 0.25; }
+      80%, 88% { opacity: 0.2; }
       92%, 100% { opacity: 1; }
     }
     
   </style>
-  <rect x="1" y="1" width="288" height="66" rx="14" fill="#0c0405" stroke="#291012" stroke-width="1.5" />
-  <rect x="14" y="13" width="40" height="40" rx="10" fill="#160709" stroke="#2e1215" stroke-width="1.2" />
-  <g transform="translate(21, 20) scale(1.0)">
-              <path fill="#ff2a3c" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+  <rect x="1" y="1" width="288" height="66" rx="14" fill="#0d0506" stroke="#220c0e" stroke-width="1.5" />
+  <rect x="14" y="13" width="40" height="40" rx="10" fill="#180a0b" />
+  <g transform="translate(22, 21) scale(1.0)">
+              <path fill="#ff2434" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
             </g>
   <g style="animation: socialSnap 5.5s steps(1, end) 0.80s infinite;">
     <text x="66" y="30" class="mono" font-size="13" font-weight="700" fill="#f5e6e8">Instagram</text>
     <text x="66" y="47" class="mono" font-size="11.5" fill="#8c6d70">@kav.innnnnn</text>
   </g>
-  <rect x="264" y="29" width="7" height="7" rx="1.5" fill="#ff2a3c" class="pulse-dot" />
+  <rect x="264" y="29" width="7" height="7" rx="1.5" fill="#ff2434" class="pulse-dot" />
 </svg>
