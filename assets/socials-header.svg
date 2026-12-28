@@ -11,14 +11,14 @@
     }
     @keyframes softBreath {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
+      50% { opacity: 0.42; }
     }
     .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
     .cursor-blink { animation: fadeBlink 0.9s steps(1, end) infinite; }
 
   </style>
-  <rect x="1" y="1" width="898" height="50" rx="14" fill="#0c0405" stroke="#291012" stroke-width="1.5" />
-  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="#ff2a3c" class="pulse-dot" />
+  <rect x="1" y="1" width="898" height="50" rx="14" fill="#0d0506" stroke="#220c0e" stroke-width="1.5" />
+  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="#ff2434" class="pulse-dot" />
   <text x="42" y="30" class="mono" font-size="14" font-weight="700" fill="#f5e6e8">socials</text>
   <text x="115" y="30" class="mono" font-size="12.5" fill="#8c6d70">cat ~/.links</text>
 </svg>
